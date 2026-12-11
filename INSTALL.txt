@@ -1,0 +1,38 @@
+INSTITUTE MS - INSTALLATION INSTRUCTIONS
+========================================
+
+Download from: https://github.com/devu-hub/institute-ms-releases/releases/latest
+(Scroll down to "Assets" and pick the file for your computer.)
+
+WINDOWS (Windows 10 / 11, 64-bit)
+---------------------------------
+1. Download  Institute-MS-Setup-<version>-x64.exe
+2. Double-click it. If Windows shows "Windows protected your PC",
+   click "More info" -> "Run anyway". (The app is not code-signed yet.)
+3. Follow the installer. Choose a folder or keep the default.
+4. Open "Institute MS" from the Start menu or desktop shortcut.
+   If the firewall asks, you can click Cancel - the app only uses this computer.
+
+MAC
+---
+1. Pick the right file:
+   - Apple Silicon Mac (M1/M2/M3/M4):  Institute-MS-<version>-arm64.dmg
+   - Intel Mac:                        Institute-MS-<version>-x64.dmg
+   (Not sure? Apple menu -> About This Mac -> "Chip" = Apple, "Processor" = Intel.)
+2. Open the .dmg and drag "Institute MS" into the Applications folder.
+3. First launch: right-click the app -> Open -> Open.
+   If macOS still blocks it: System Settings -> Privacy & Security ->
+   scroll down -> "Open Anyway".
+
+FIRST RUN
+---------
+- The app asks you to create the Admin account (name, email, password).
+- Then set up your institute under Admin -> Customize (name, logo, colours).
+- All data stays on your own computer:
+    Mac:      ~/Library/Application Support/Institute MS/
+    Windows:  %APPDATA%\Institute MS\
+  Back up that folder to keep your data safe.
+
+UPDATING
+--------
+Download the new version and install it over the old one. Your data is kept.
